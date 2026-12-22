@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 export const AboutHistory = () => {
   return (
@@ -7,12 +8,9 @@ export const AboutHistory = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           
           {/* Coluna da Imagem (Vertical) */}
-          <div className="relative h-[600px] rounded-3xl overflow-hidden shadow-2xl order-2 lg:order-1 bg-slate-900 flex items-center justify-center border border-slate-100">
-            {/* Imagem Placeholder - Substituir pela foto da sala de controle */}
+          <div className="relative h-[600px] rounded-3xl overflow-hidden shadow-2xl order-2 lg:order-1 bg-slate-900 border border-slate-100">
+            <Image src="/images/about-us.jpg" alt="Equipe da Pulnet Tecnologia trabalhando" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#020B1A] to-transparent opacity-80 z-10"></div>
-            <span className="text-slate-500 text-sm relative z-20">
-                [ Inserir Imagem da Sala de Controle (Vertical) ]
-            </span>
           </div>
 
           {/* Coluna de Conteúdo */}

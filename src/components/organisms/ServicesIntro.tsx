@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 export const ServicesIntro = () => {
   return (
@@ -8,20 +9,11 @@ export const ServicesIntro = () => {
           
           {/* Mosaico de Imagens (Bento Grid) */}
           <div className="grid grid-cols-2 gap-4 h-[500px]">
-            <div className="flex flex-col gap-4">
-              <div className="bg-slate-200 rounded-3xl h-3/5 overflow-hidden relative shadow-lg">
-                <div className="absolute inset-0 bg-slate-300 flex items-center justify-center text-slate-500 text-sm">Img 1</div>
-              </div>
-              <div className="bg-slate-200 rounded-3xl h-2/5 overflow-hidden relative shadow-lg">
-                <div className="absolute inset-0 bg-slate-400 flex items-center justify-center text-slate-600 text-sm">Img 2</div>
-              </div>
+            <div className="rounded-3xl h-full overflow-hidden relative shadow-lg">
+              <Image src="/images/servidores.jpg" alt="Rack de servidores em data center" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" />
             </div>
-            <div className="bg-slate-200 rounded-3xl h-full overflow-hidden relative shadow-lg transform translate-y-8">
-              <div className="absolute inset-0 bg-slate-800 flex items-center justify-center text-slate-400 text-sm">Img 3 (Vertical)</div>
-              {/* Botão de Play centralizado (detalhe da sua referência) */}
-              <button className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
-                <svg className="w-6 h-6 text-[#00D4FF] ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-              </button>
+            <div className="rounded-3xl h-full overflow-hidden relative shadow-lg transform translate-y-8">
+              <Image src="/images/cabos-de-rede.jpg" alt="Cabeamento de rede organizado" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" />
             </div>
           </div>
 

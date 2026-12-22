@@ -340,6 +340,8 @@ export function ServicePage({ content }: { content: ServicePageContent }) {
           description={content.hero.description ?? solution.summary}
           ctaText={content.hero.ctaText ?? "Solicitar contato"}
           ctaHref="/contato/"
+          highlightBadge={content.hero.highlightBadge}
+          floatingIcons={content.hero.floatingIcons}
         />
 
         {content.sections.map((s, i) => renderSection(s, i))}

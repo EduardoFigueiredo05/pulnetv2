@@ -1,0 +1,89 @@
+# Configuração da Netlify
+# Build: gera o site estático na pasta "out" (next.config.ts usa output: 'export').
+
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Site 100% estático: dispensa o runtime de Next.js da Netlify (funções/servidor)
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+# Redirecionamentos 301 dos endereços antigos do site.
+# A Netlify trata a barra final automaticamente (/servicos/x e /servicos/x/).
+
+[[redirects]]
+  from = "/servicos/gerenciamento-ti/"
+  to = "/servicos/helpdesk-suporte-tecnico/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/firewall-pfsense/"
+  to = "/servicos/firewall-gerenciado/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/seguranca-usuario/"
+  to = "/servicos/protecao-endpoints/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/backup-nuvem/"
+  to = "/servicos/backup-servidores/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/vmware-backup/"
+  to = "/servicos/backup-servidores/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/backup-365/"
+  to = "/servicos/backup-m365-google-workspace/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/cloud-computing/"
+  to = "/servicos/servidores-em-nuvem/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/solucoes-ambiente-365/"
+  to = "/servicos/microsoft-365/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/gerenciamento-rede/"
+  to = "/servicos/redes-corporativas/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/servidores-on-premise/"
+  to = "/servicos/servidores-virtualizacao/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/bitdefender-security/"
+  to = "/servicos/protecao-endpoints/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/cloud-backup/"
+  to = "/servicos/backup-servidores/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/fortinet-fortigate/"
+  to = "/servicos/firewall-gerenciado/"
+  status = 301
+
+[[redirects]]
+  from = "/servicos/servico-hardware/"
+  to = "/servicos/haas/"
+  status = 301
+
+[[redirects]]
+  from = "/portal-cliente/"
+  to = "https://pulnet.suport.cloud"
+  status = 301

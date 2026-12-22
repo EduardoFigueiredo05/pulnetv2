@@ -11,6 +11,14 @@ const content: ServicePageContent = {
     title: "Seu Microsoft 365, explorado em todo o potencial.",
     subtitle: "Parceiro Microsoft CSP: licenças, implantação e gestão com um único fornecedor.",
     ctaText: "Otimizar meu ambiente 365",
+    highlightBadge: "Parceiro Microsoft CSP",
+    floatingIcons: [
+      { src: "/logos-microsoft/outlook.png", position: "top-48 right-[8%]", rotate: -8, size: "md" },
+      { src: "/logos-microsoft/teams.png", position: "top-36 right-[20%]", rotate: 6, delay: 0.6 },
+      { src: "/logos-microsoft/excel.png", position: "top-72 right-[4%]", rotate: 10, delay: 1.2 },
+      { src: "/logos-microsoft/onedrive.png", position: "top-[23rem] right-[22%]", rotate: -6, size: "md", delay: 1.8 },
+      { src: "/logos-microsoft/power-bi.png", position: "top-[30rem] right-[10%]", rotate: 8, delay: 0.9 },
+    ],
   },
   sections: [
     {

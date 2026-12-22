@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export const AboutHero = () => {
@@ -40,12 +41,8 @@ export const AboutHero = () => {
             {/* Grid pattern background para a imagem */}
             <div className="absolute -inset-4 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9IiNjYmQ1ZTEiLz48L3N2Zz4=')] opacity-50 z-0 mask-image:linear-gradient(to_bottom,white,transparent)"></div>
             
-            <div className="relative z-10 bg-slate-900 rounded-3xl shadow-2xl aspect-[4/3] overflow-hidden border border-slate-800 flex items-center justify-center transform lg:-rotate-2 hover:rotate-0 transition-transform duration-500">
-              {/* Espaço para a foto (ex: Terra vista do espaço). Substitua por <Image /> do Next.js */}
-              <div className="absolute inset-0 bg-gradient-to-br from-slate-800 to-slate-950"></div>
-              <span className="text-slate-500 text-sm relative z-20">
-                [ Inserir Imagem do Espaço aqui ]
-              </span>
+            <div className="relative z-10 bg-slate-900 rounded-3xl shadow-2xl aspect-[4/3] overflow-hidden border border-slate-800 transform lg:-rotate-2 hover:rotate-0 transition-transform duration-500">
+              <Image src="/images/QuadroPulnet.jpg" alt="Quadro Compromisso Pulnet Tecnologia" fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
             </div>
           </div>
 

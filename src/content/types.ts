@@ -1,4 +1,5 @@
 import type { IconName } from "@/components/atoms/Icons";
+import type { HeroFloatingIcon } from "@/components/organisms/ServiceHero";
 
 // Tipos do conteúdo das páginas de solução.
 // Cada página em src/content/services/*.ts descreve suas seções com estes blocos,
@@ -54,6 +55,10 @@ export interface ServicePageContent {
     /** Parágrafo. Se omitido, usa o texto curto da v5 */
     description?: string;
     ctaText?: string;
+    /** Selo extra ao lado da categoria */
+    highlightBadge?: string;
+    /** Ícones flutuantes animados à direita do hero (telas grandes) */
+    floatingIcons?: HeroFloatingIcon[];
   };
   sections: Section[];
   cta: { title: string; text: string; buttonText?: string };
