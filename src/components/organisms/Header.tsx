@@ -33,6 +33,9 @@ export const Header = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Na home, enquanto a página está no topo, o cabeçalho fica em vidro sobre a imagem do hero.
+  const glass = pathname === '/' && !isScrolled && !mobileOpen;
+
   const isActive = (path: string) => {
     if (path === '/') return pathname === '/';
     return pathname.startsWith(path);
@@ -40,6 +43,11 @@ export const Header = () => {
 
   const getNavClasses = (path: string) => {
     const active = isActive(path);
+    if (glass) {
+      return `relative text-[15px] pb-1 transition-colors flex items-center gap-1 ${
+        active ? 'font-semibold text-white' : 'font-medium text-slate-200 hover:text-white'
+      }`;
+    }
     return `relative text-[15px] pb-1 transition-colors flex items-center gap-1 ${
       active
         ? 'font-semibold text-sky-700 after:block after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-sky-700'
@@ -49,10 +57,17 @@ export const Header = () => {
 
   return (
     <header
-      className={`fixed top-0 w-full z-50 transition-all duration-300 bg-[#F8FAFC]
-        ${isScrolled ? 'shadow-md py-3' : 'py-4'}`}
+      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+        glass ? 'bg-transparent pt-5' : `bg-[#F8FAFC] ${isScrolled ? 'shadow-md py-3' : 'py-4'}`
+      }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between relative">
+      <div
+        className={`max-w-7xl mx-auto flex items-center justify-between relative transition-all duration-300 ${
+          glass
+            ? 'px-4 sm:px-6 py-2.5 mx-4 xl:mx-auto rounded-2xl bg-white/[0.06] border border-white/10 backdrop-blur-xl shadow-lg shadow-black/20'
+            : 'px-4 sm:px-6 lg:px-8'
+        }`}
+      >
 
         {/* Logo Pulnet */}
         <Link href="/" className="flex items-center gap-3 group">
@@ -64,7 +79,7 @@ export const Header = () => {
             className="object-contain group-hover:scale-105 transition-transform duration-300"
             priority
           />
-          <span className="text-[22px] font-heading font-semibold text-slate-900 tracking-tight">
+          <span className={`text-[22px] font-heading font-semibold tracking-tight transition-colors ${glass ? 'text-white' : 'text-slate-900'}`}>
             Pulnet Tecnologia
           </span>
         </Link>
@@ -130,20 +145,24 @@ export const Header = () => {
           </nav>
 
           {/* Divisor Visual */}
-          <div className="w-px h-6 bg-slate-200"></div>
+          <div className={`w-px h-6 ${glass ? 'bg-white/20' : 'bg-slate-200'}`}></div>
 
           {/* Botões de Ação (CTAs) */}
           <div className="flex items-center gap-3">
             <Link
               href="/contato/"
-              className="inline-flex items-center justify-center px-5 py-2 text-[14px] font-bold text-slate-900 bg-white border border-slate-300 hover:bg-slate-50 hover:border-slate-400 rounded-md transition-all shadow-sm"
+              className={`inline-flex items-center justify-center px-5 py-2 text-[14px] font-bold rounded-md transition-all shadow-sm ${
+                glass ? 'text-[#020B1A] bg-white hover:bg-slate-100 border border-white' : 'text-slate-900 bg-white border border-slate-300 hover:bg-slate-50 hover:border-slate-400'
+              }`}
             >
               Fale conosco
             </Link>
 
             {/* ITEM 3: ÁREA DO CLIENTE */}
             <div className="group relative">
-              <button className="inline-flex items-center justify-center gap-2 px-5 py-2 text-[14px] font-bold text-slate-900 bg-slate-100 hover:bg-slate-200 border border-slate-200 rounded-md transition-all shadow-sm">
+              <button className={`inline-flex items-center justify-center gap-2 px-5 py-2 text-[14px] font-bold rounded-md transition-all shadow-sm ${
+                glass ? 'text-white bg-white/10 hover:bg-white/20 border border-white/20' : 'text-slate-900 bg-slate-100 hover:bg-slate-200 border border-slate-200'
+              }`}>
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 16 16">
                   <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
                   <path fillRule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z"/>
@@ -201,7 +220,7 @@ export const Header = () => {
             onClick={() => setMobileOpen((v) => !v)}
             aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
             aria-expanded={mobileOpen}
-            className="text-slate-900 p-2 hover:bg-slate-200 rounded-lg transition-colors"
+            className={`p-2 rounded-lg transition-colors ${glass ? 'text-white hover:bg-white/10' : 'text-slate-900 hover:bg-slate-200'}`}
           >
             {mobileOpen ? (
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /></svg>
