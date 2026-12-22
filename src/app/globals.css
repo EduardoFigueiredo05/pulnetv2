@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  /* Nossas Cores do Design System da Pulnet */
+  --color-brand-dark: #0F172A;
+  --color-brand-light: #F8FAFC;
+  --color-brand-accent: #2563EB;
+  --color-brand-accent-hover: #1D4ED8;
+  --color-feedback-success: #16A34A;
+
+  /* Tipografia padronizada do site:
+     - Títulos (h1/h2/h3/h4, números de destaque): Sora, peso 600 -> classe "font-heading"
+     - Corpo de texto e legendas: DM Sans, peso 400 -> classe "font-sans" (padrão do body) */
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Base de estilos utilitários (Dark mode e transições) */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+@layer utilities {
+  .link-animado {
+    @apply relative inline-block transition-colors duration-300;
+  }
+  .link-animado::after {
+    @apply content-[''] block absolute bottom-0 left-0 h-[1.5px] w-0 bg-current transition-all duration-300;
+  }
+  .link-animado:hover::after {
+    @apply w-full;
+  }
+
+  /* Fade sutil usado pelo componente de Abas (Tabs/Nested Tabs) ao trocar
+     o painel ativo no desktop. */
+  @keyframes tab-fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .animate-tab-fade-in {
+    animation: tab-fade-in 0.35s ease-out;
+  }
+}

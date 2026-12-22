@@ -1,0 +1,25 @@
+# Pulnet Tecnologia – regras do servidor (Apache/LiteSpeed, hospedagem Napoleon).
+# ATENÇÃO: se já existir um .htaccess no servidor (ex.: regras de HTTPS ou www),
+# junte o conteúdo dos dois arquivos em vez de substituir.
+
+# Página de erro 404 gerada pelo build
+ErrorDocument 404 /404.html
+
+# Redirecionamentos 301 dos endereços antigos (com ou sem barra no final)
+RedirectMatch 301 ^/servicos/gerenciamento-ti/?$ /servicos/helpdesk-suporte-tecnico/
+RedirectMatch 301 ^/servicos/firewall-pfsense/?$ /servicos/firewall-gerenciado/
+RedirectMatch 301 ^/servicos/seguranca-usuario/?$ /servicos/protecao-endpoints/
+RedirectMatch 301 ^/servicos/backup-nuvem/?$ /servicos/backup-servidores/
+RedirectMatch 301 ^/servicos/vmware-backup/?$ /servicos/backup-servidores/
+RedirectMatch 301 ^/servicos/backup-365/?$ /servicos/backup-m365-google-workspace/
+RedirectMatch 301 ^/servicos/cloud-computing/?$ /servicos/servidores-em-nuvem/
+RedirectMatch 301 ^/servicos/solucoes-ambiente-365/?$ /servicos/microsoft-365/
+RedirectMatch 301 ^/servicos/gerenciamento-rede/?$ /servicos/redes-corporativas/
+RedirectMatch 301 ^/servicos/servidores-on-premise/?$ /servicos/servidores-virtualizacao/
+RedirectMatch 301 ^/servicos/bitdefender-security/?$ /servicos/protecao-endpoints/
+RedirectMatch 301 ^/servicos/cloud-backup/?$ /servicos/backup-servidores/
+RedirectMatch 301 ^/servicos/fortinet-fortigate/?$ /servicos/firewall-gerenciado/
+RedirectMatch 301 ^/servicos/servico-hardware/?$ /servicos/haas/
+
+# Antigo link do Portal do Cliente
+RedirectMatch 301 ^/portal-cliente/?$ https://pulnet.suport.cloud
