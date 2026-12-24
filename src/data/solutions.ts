@@ -352,6 +352,8 @@ export const contractModels = [
 export const partners: {
   name: string;
   logo?: string;
+  /** Texto exibido ao lado do logo quando o arquivo é só um ícone */
+  logoText?: string;
   partnership: string;
   description: string;
 }[] = [
@@ -364,34 +366,36 @@ export const partners: {
   },
   {
     name: "Google Workspace",
+    logo: "/imgs_logos/google-g.png",
+    logoText: "Google Workspace",
     partnership: "Parceiro Google Workspace",
     description:
       "Fornecimento de licenças Google Workspace, gestão do console de administração e migração de outros provedores de e-mail.",
   },
   {
     name: "Fortinet",
-    logo: "/imgs_logos/logo-fortinet.png",
+    logo: "/imgs_logos/fortinet.png",
     partnership: "Parceiro Fortinet",
     description:
       "Venda, implantação e gestão de firewalls FortiGate, com as licenças de segurança FortiGuard e o suporte FortiCare.",
   },
   {
     name: "Acronis",
-    logo: "/imgs_logos/acronis_cloud.png",
+    logo: "/imgs_logos/acronis.png",
     partnership: "Parceiro Acronis",
     description:
       "Backup de servidores, máquinas virtuais, Microsoft 365 e Google Workspace, Disaster Recovery e proteção de endpoints com o Acronis Cyber Protect Cloud.",
   },
   {
     name: "Bitdefender",
-    logo: "/imgs_logos/bitdefender-antivirus-logo.png",
+    logo: "/imgs_logos/bitdefender.png",
     partnership: "Parceiro Bitdefender",
     description:
       "Licenciamento, implantação e gestão do Bitdefender GravityZone, com antivírus, EDR e XDR para estações e servidores.",
   },
   {
     name: "Kaspersky",
-    logo: "/imgs_logos/Kaspersky_Lab-Logo.png",
+    logo: "/imgs_logos/kaspersky.png",
     partnership: "Parceiro Kaspersky",
     description: "Licenciamento e implantação de soluções Kaspersky para estações e servidores.",
   },
@@ -410,7 +414,7 @@ export const partners: {
 ];
 
 /** Logos da faixa de parceiros (carrossel). Inclui a PRT Soluções, mantida a pedido. */
-export const partnerLogos: { name: string; logo?: string }[] = [
-  ...partners.map(({ name, logo }) => ({ name, logo })),
+export const partnerLogos: { name: string; logo?: string; logoText?: string }[] = [
+  ...partners.map(({ name, logo, logoText }) => ({ name, logo, logoText })),
   { name: "PRT Soluções", logo: "/imgs_logos/PRT Soluções - Horizontal - Principal.avif" },
 ];

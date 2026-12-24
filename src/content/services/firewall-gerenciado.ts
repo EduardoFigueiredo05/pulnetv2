@@ -90,7 +90,7 @@ const content: ServicePageContent = {
       type: "logos",
       title: "Plataformas que implantamos e gerenciamos",
       items: [
-        { name: "Fortinet FortiGate", logo: "/imgs_logos/logo-fortinet.png", note: "Parceiro Fortinet" },
+        { name: "Fortinet FortiGate", logo: "/imgs_logos/fortinet.png", note: "Parceiro Fortinet" },
         { name: "pfSense", logo: "/imgs_logos/pfsense-logo.png" },
       ],
     },

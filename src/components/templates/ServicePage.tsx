@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Header } from "@/components/organisms/Header";
 import { ServiceHero } from "@/components/organisms/ServiceHero";
 import { Icon, WhatsAppIcon } from "@/components/atoms/Icons";
+import { BrandLogo } from "@/components/atoms/BrandLogo";
 import { findSolution } from "@/data/solutions";
 import { site } from "@/data/site";
 import type { CardItem, Section, ServicePageContent } from "@/content/types";
@@ -215,15 +216,10 @@ function renderSection(section: Section, index: number) {
             {section.items.map((item) => (
               <div
                 key={item.name}
-                className={`${muted ? "bg-white" : "bg-slate-50"} border border-slate-200 rounded-2xl px-8 py-6 min-w-[200px] flex flex-col items-center justify-center gap-3`}
+                className={`${muted ? "bg-white" : "bg-slate-50"} border border-slate-200 rounded-2xl px-10 py-8 min-w-[260px] min-h-[150px] flex flex-col items-center justify-center gap-3`}
               >
-                {item.logo ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={item.logo} alt={`Logo ${item.name}`} className="h-10 w-auto max-w-[160px] object-contain" />
-                ) : (
-                  <span className="text-lg font-heading font-semibold text-slate-800">{item.name}</span>
-                )}
-                {item.note && <span className="text-xs text-slate-500 text-center max-w-[180px]">{item.note}</span>}
+                <BrandLogo name={item.name} logo={item.logo} logoText={item.logoText} heightClass="h-14" />
+                {item.note && <span className="text-xs text-slate-500 text-center max-w-[200px]">{item.note}</span>}
               </div>
             ))}
           </div>

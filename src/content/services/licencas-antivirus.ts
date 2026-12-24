@@ -70,8 +70,8 @@ const content: ServicePageContent = {
       type: "logos",
       title: "Fabricantes parceiros",
       items: [
-        { name: "Bitdefender", logo: "/imgs_logos/bitdefender-antivirus-logo.png" },
-        { name: "Kaspersky", logo: "/imgs_logos/Kaspersky_Lab-Logo.png" },
+        { name: "Bitdefender", logo: "/imgs_logos/bitdefender.png" },
+        { name: "Kaspersky", logo: "/imgs_logos/kaspersky.png" },
       ],
     },
     {

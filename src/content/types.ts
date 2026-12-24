@@ -29,7 +29,7 @@ export type Section =
       eyebrow?: string;
       title: string;
       intro?: string;
-      items: { name: string; logo?: string; note?: string }[];
+      items: { name: string; logo?: string; logoText?: string; note?: string }[];
     }
   | { type: "links"; eyebrow?: string; title: string; intro?: string; items: CardItem[] }
   | {

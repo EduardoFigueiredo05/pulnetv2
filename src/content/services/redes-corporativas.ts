@@ -68,7 +68,7 @@ const content: ServicePageContent = {
       type: "logos",
       title: "Tecnologias que projetamos e gerenciamos",
       items: [
-        { name: "Fortinet", logo: "/imgs_logos/logo-fortinet.png" },
+        { name: "Fortinet", logo: "/imgs_logos/fortinet.png" },
         { name: "TP-Link Omada", logo: "/imgs_logos/tplink-logo.webp" },
         { name: "Ubiquiti UniFi", logo: "/imgs_logos/ubiquiti-logo.png" },
         { name: "Intelbras" },

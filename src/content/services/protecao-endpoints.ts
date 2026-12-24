@@ -98,9 +98,9 @@ const content: ServicePageContent = {
       type: "logos",
       title: "Tecnologias que operamos",
       items: [
-        { name: "Bitdefender", logo: "/imgs_logos/bitdefender-antivirus-logo.png" },
-        { name: "Kaspersky", logo: "/imgs_logos/Kaspersky_Lab-Logo.png" },
-        { name: "Acronis", logo: "/imgs_logos/acronis_cloud.png" },
+        { name: "Bitdefender", logo: "/imgs_logos/bitdefender.png" },
+        { name: "Kaspersky", logo: "/imgs_logos/kaspersky.png" },
+        { name: "Acronis", logo: "/imgs_logos/acronis.png" },
         { name: "Microsoft Defender", logo: "/imgs_logos/microsoft-defender.webp" },
       ],
     },

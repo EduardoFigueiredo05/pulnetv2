@@ -1,5 +1,6 @@
 import React from 'react';
 import { partnerLogos } from '@/data/solutions';
+import { BrandLogo } from '@/components/atoms/BrandLogo';
 
 export const Partners = () => {
   // Lista vinda de src/data/solutions.ts (parceiros da v5 + PRT Soluções).
@@ -44,19 +45,7 @@ export const Partners = () => {
               key={index} 
               className="flex items-center justify-center mx-8 sm:mx-12 transition-transform cursor-pointer hover:scale-110"
             >
-              {partner.logo ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  src={partner.logo}
-                  alt={`Logo ${partner.name}`}
-                  // A altura fixa garante que todas fiquem com tamanhos iguais e proporcionais
-                  className="h-10 md:h-12 w-auto object-contain max-w-[180px]"
-                />
-              ) : (
-                <span className="h-10 md:h-12 flex items-center text-xl md:text-2xl font-heading font-semibold text-slate-700 whitespace-nowrap">
-                  {partner.name}
-                </span>
-              )}
+              <BrandLogo name={partner.name} logo={partner.logo} logoText={partner.logoText} heightClass="h-10 md:h-12" />
             </div>
           ))}
         </div>

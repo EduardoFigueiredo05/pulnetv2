@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { Header } from "@/components/organisms/Header";
 import { partners } from "@/data/solutions";
+import { BrandLogo } from "@/components/atoms/BrandLogo";
 
 export const metadata = {
   title: "Parceiros | Pulnet Tecnologia",
@@ -39,13 +40,8 @@ export default function ParceirosPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               {partners.map((p) => (
                 <div key={p.name} className="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-brand-accent hover:shadow-lg transition-all duration-300 flex flex-col">
-                  <div className="h-14 flex items-center mb-6">
-                    {p.logo ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={p.logo} alt={`Logo ${p.name}`} className="h-10 w-auto max-w-[160px] object-contain" />
-                    ) : (
-                      <span className="text-2xl font-heading font-semibold text-slate-800">{p.name}</span>
-                    )}
+                  <div className="h-16 flex items-center mb-6">
+                    <BrandLogo name={p.name} logo={p.logo} logoText={p.logoText} heightClass="h-10" textClass="text-lg whitespace-nowrap" maxWidthClass="max-w-full" />
                   </div>
                   <span className="text-brand-accent font-bold tracking-widest uppercase text-[11px] mb-2">{p.partnership}</span>
                   <p className="text-sm text-slate-600 leading-relaxed">{p.description}</p>

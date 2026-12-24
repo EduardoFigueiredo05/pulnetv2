@@ -7,6 +7,7 @@ import { HomePain } from "@/components/organisms/HomePain";
 import { HomeServices } from "@/components/organisms/HomeServices"; // NOVO: Layout Ziguezague
 import { HomeProcess } from "@/components/organisms/HomeProcess"; // NOVO: 3 Passos
 import { ContractModels } from "@/components/organisms/ContractModels";
+import { HomePartnersCTA } from "@/components/organisms/HomePartnersCTA";
 import { HomeCTA } from "@/components/organisms/HomeCTA";
 
 export default function Home() {
@@ -36,6 +37,9 @@ export default function Home() {
         <HomeProcess />
 
         {/* Como o cliente pode comprar */}
+        {/* Chamada para a página de parceiros */}
+        <HomePartnersCTA />
+
         <ContractModels />
 
         {/* Fechamento final e redirecionamento para o Contato */}

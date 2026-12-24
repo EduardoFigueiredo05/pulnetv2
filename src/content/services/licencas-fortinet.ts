@@ -59,7 +59,7 @@ const content: ServicePageContent = {
     {
       type: "logos",
       title: "Parceiro Fortinet",
-      items: [{ name: "Fortinet", logo: "/imgs_logos/logo-fortinet.png", note: "FortiGate, FortiGuard e FortiCare" }],
+      items: [{ name: "Fortinet", logo: "/imgs_logos/fortinet.png", note: "FortiGate, FortiGuard e FortiCare" }],
     },
     {
       type: "faq",

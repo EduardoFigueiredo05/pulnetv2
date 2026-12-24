@@ -20,7 +20,7 @@ const content: ServicePageContent = {
         { icon: "clock", title: "Resolução Rápida", desc: "Chamados priorizados por impacto, para reduzir o tempo de parada de quem depende da TI para trabalhar." },
         { icon: "ticket", title: "Sistema de Chamados", desc: "Toda solicitação é registrada em sistema de helpdesk, com responsável, prazo e acompanhamento até o encerramento." },
         { icon: "lock", title: "Acesso Remoto Controlado", desc: "Atendimento remoto com ferramenta homologada, autorização do usuário e registro de cada sessão." },
-        { icon: "book", title: "Base de Conhecimento", desc: "Soluções documentadas sobre o seu ambiente, para resolver mais rápido problemas que se repetem." },
+        { icon: "book", title: "Base de Conhecimento", desc: "Soluções e procedimentos documentados sobre o seu ambiente para resolver mais rápido e com padrão as demandas do dia a dia." },
         { icon: "document", title: "Histórico de Atendimentos", desc: "Tudo o que foi feito em cada equipamento e usuário fica registrado e disponível para consulta." },
         { icon: "chart", title: "Relatórios e Métricas", desc: "Estatísticas de chamados, tempo médio de resolução e principais causas de incidentes." },
       ],
